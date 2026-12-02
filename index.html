@@ -807,18 +807,7 @@
     }
 
 
-    /* WeChat Buttons, Floating Stack & Modal */
-    .btn-wechat {
-      background: #07C160;
-      color: #FFFFFF;
-      box-shadow: 0 8px 24px rgba(7, 193, 96, 0.26);
-    }
-    .btn-wechat:hover {
-      background: #06AD56;
-      transform: translateY(-1px);
-      box-shadow: 0 12px 28px rgba(7, 193, 96, 0.36);
-      color: #FFFFFF;
-    }
+    /* Floating inquiry stack */
     .float-cta-stack {
       position: fixed;
       right: 24px;
@@ -829,144 +818,8 @@
       align-items: flex-end;
       gap: 10px;
     }
-    .wechat-float {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: #07C160;
-      color: #FFFFFF;
-      padding: 12px 20px 12px 15px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      box-shadow: 0 10px 28px rgba(7, 193, 96, 0.38), 0 4px 12px rgba(15, 23, 42, 0.14);
-      transition: all 0.22s ease;
-      border: 2px solid #FFFFFF;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .wechat-float:hover {
-      background: #06AD56;
-      transform: translateY(-2px) scale(1.02);
-    }
     .wa-float {
       position: static !important;
-    }
-    .wechat-modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(14, 23, 43, 0.62);
-      backdrop-filter: blur(5px);
-      z-index: 2000;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .wechat-modal-backdrop.active {
-      display: flex;
-    }
-    .wechat-modal-card {
-      background: #FFFFFF;
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      max-width: 440px;
-      width: 100%;
-      padding: 32px 28px 26px;
-      position: relative;
-      box-shadow: 0 24px 60px rgba(14, 23, 43, 0.25);
-      text-align: center;
-    }
-    .wechat-modal-close {
-      position: absolute;
-      top: 14px;
-      right: 18px;
-      background: none;
-      border: none;
-      font-size: 1.7rem;
-      color: var(--muted);
-      cursor: pointer;
-      line-height: 1;
-    }
-    .wechat-modal-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: rgba(7, 193, 96, 0.1);
-      color: #059649;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 12px;
-    }
-    .wechat-modal-card h3 {
-      font-size: 1.75rem;
-      color: var(--navy);
-      margin-bottom: 8px;
-    }
-    .wechat-modal-card p {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-    .wechat-id-box {
-      background: var(--bg-cream);
-      border: 1.5px dashed #07C160;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 16px;
-    }
-    .wechat-id-label {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: #059649;
-      font-weight: 700;
-      display: block;
-    }
-    .wechat-id-value {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--navy);
-      letter-spacing: 0.04em;
-      margin-top: 2px;
-      font-family: 'Plus Jakarta Sans', monospace, sans-serif;
-    }
-    .wechat-steps {
-      text-align: left;
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      font-size: 0.82rem;
-      color: var(--charcoal);
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .wechat-toast {
-      position: fixed;
-      bottom: 28px;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      background: #14213D;
-      color: #FFFFFF;
-      padding: 12px 22px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.25);
-      z-index: 3000;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s ease;
-    }
-    .wechat-toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
     }
     .nav-blog-pill {
       display: inline-flex;
@@ -1092,8 +945,6 @@
     .float-btn:hover {
       transform: translateY(-2px);
     }
-    .float-email { background: #14213D; }
-    .float-wc { background: #07C160; }
     .float-wa { background: #25D366; }
     .float-btn .mob-label { display: none; }
 
@@ -1204,14 +1055,12 @@
         font-size: 0.84rem;
         width: 100%;
       }
-      .hero-actions .btn-whatsapp,
-      .hero-actions .btn-wechat {
+      .hero-actions .btn-whatsapp {
         padding: 8px 10px;
         font-size: 0.75rem;
         width: 100%;
       }
-      .hero-actions .btn-whatsapp svg,
-      .hero-actions .btn-wechat svg {
+      .hero-actions .btn-whatsapp svg {
         width: 15px;
         height: 15px;
         flex-shrink: 0;
@@ -1518,8 +1367,7 @@
         font-size: 0.82rem;
         width: 100%;
       }
-      .form-actions .btn-whatsapp,
-      .form-actions .btn-wechat {
+      .form-actions .btn-whatsapp {
         padding: 8px 10px;
         font-size: 0.74rem;
         width: 100%;
@@ -1629,8 +1477,6 @@
           <div class="hero-actions">
             <a href="#contact" class="btn btn-primary">Request Catalog &amp; Wholesale Quote</a>
             <a href="https://wa.me/821027549616?text=Hello%20DUCKCHEON%20KOREA%2C%20I%20would%20like%20to%20inquire%20about%20K-Beauty%20wholesale%20%26%20export." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.999 4.486-9.999 10.002 0 1.766.461 3.489 1.337 5.01L2 22l5.122-1.342a9.958 9.958 0 0 0 4.907 1.298h.004c5.515 0 9.998-4.486 9.998-10.002 0-2.672-1.04-5.185-2.928-7.074C17.215 3.04 14.703 2 12.031 2zm5.847 14.294c-.246.693-1.434 1.326-1.995 1.409-.513.077-1.163.109-1.878-.118-.434-.138-.99-.322-1.703-.63-2.997-1.293-4.954-4.31-5.104-4.509-.149-.199-1.219-1.622-1.219-3.094 0-1.472.771-2.196 1.045-2.495.274-.299.597-.374.796-.374.199 0 .398.002.572.01.183.009.429-.07.672.513.249.598.846 2.067.921 2.217.075.149.124.324.025.523-.099.199-.149.324-.299.498-.149.174-.314.389-.448.523-.149.149-.304.312-.131.611.174.299.773 1.275 1.66 2.066 1.141 1.017 2.103 1.332 2.402 1.481.299.149.473.125.647-.075.174-.199.746-.872.945-1.171.199-.299.398-.249.672-.149.274.099 1.742.822 2.041.971.299.149.498.224.572.349.075.125.075.722-.171 1.415z"/></svg> WhatsApp Direct Inquiry</a>
-            <button type="button" onclick="openWechatModal()" class="btn btn-wechat"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg> WeChat ID: intid85</button>
-            <a href="mailto:duckcheonkorea@gmail.com" class="btn btn-outline">duckcheonkorea@gmail.com</a>
           </div>
           <div class="trust-strip">
             <div class="trust-item">
@@ -2114,12 +1960,6 @@
               <div class="info-value">DUCKCHEON KOREA (Duckcheon Co., Ltd.)</div>
             </div>
 
-            <div class="info-box">
-              <div class="info-label">Official Export &amp; B2B Inquiry Email</div>
-              <div class="info-value">
-                <a href="mailto:duckcheonkorea@gmail.com">duckcheonkorea@gmail.com</a>
-              </div>
-            </div>
 
             <div class="info-box" style="border-color: rgba(37, 211, 102, 0.4); background: rgba(37, 211, 102, 0.06);">
               <div class="info-label" style="color: #15803D;">WhatsApp Global Buyer Desk (Fast Response)</div>
@@ -2130,15 +1970,6 @@
               </div>
             </div>
 
-            <div class="info-box" style="border-color: rgba(7, 193, 96, 0.42); background: rgba(7, 193, 96, 0.06);">
-              <div class="info-label" style="color: #059649;">WeChat Official Buyer Desk (微信批发咨询)</div>
-              <div class="info-value" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-top:4px;">
-                <span style="display:inline-flex; align-items:center; gap:7px; color:#059649; font-weight:700;">
-                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg> WeChat ID: <code style="background:#fff; padding:2px 8px; border-radius:6px; border:1px solid rgba(7,193,96,0.35);">intid85</code>
-                </span>
-                <button type="button" onclick="openWechatModal()" style="background:#07C160; color:#fff; border:none; border-radius:999px; padding:5px 12px; font-size:0.78rem; font-weight:700; cursor:pointer;">Copy ID / Connect</button>
-              </div>
-            </div>
 
             <div class="info-box">
               <div class="info-label">Origin &amp; Operations</div>
@@ -2178,10 +2009,8 @@
                 <textarea id="message" required placeholder="Please tell us the K-Beauty brands, product categories, or estimated quantities you are looking to source..."></textarea>
               </div>
               <div class="form-actions">
-                <button type="submit" class="btn btn-primary">Send Inquiry via Email</button>
+                <button type="submit" class="btn btn-primary">Send Inquiry via WhatsApp</button>
                 <a href="https://wa.me/821027549616?text=Hello%20DUCKCHEON%20KOREA%2C%20I%20would%20like%20to%20inquire%20about%20K-Beauty%20wholesale%20%26%20export." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.999 4.486-9.999 10.002 0 1.766.461 3.489 1.337 5.01L2 22l5.122-1.342a9.958 9.958 0 0 0 4.907 1.298h.004c5.515 0 9.998-4.486 9.998-10.002 0-2.672-1.04-5.185-2.928-7.074C17.215 3.04 14.703 2 12.031 2zm5.847 14.294c-.246.693-1.434 1.326-1.995 1.409-.513.077-1.163.109-1.878-.118-.434-.138-.99-.322-1.703-.63-2.997-1.293-4.954-4.31-5.104-4.509-.149-.199-1.219-1.622-1.219-3.094 0-1.472.771-2.196 1.045-2.495.274-.299.597-.374.796-.374.199 0 .398.002.572.01.183.009.429-.07.672.513.249.598.846 2.067.921 2.217.075.149.124.324.025.523-.099.199-.149.324-.299.498-.149.174-.314.389-.448.523-.149.149-.304.312-.131.611.174.299.773 1.275 1.66 2.066 1.141 1.017 2.103 1.332 2.402 1.481.299.149.473.125.647-.075.174-.199.746-.872.945-1.171.199-.299.398-.249.672-.149.274.099 1.742.822 2.041.971.299.149.498.224.572.349.075.125.075.722-.171 1.415z"/></svg> Chat on WhatsApp</a>
-                <button type="button" onclick="openWechatModal()" class="btn btn-wechat"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.326.326 0 0 0 .167-.054l1.903-1.114a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.348-8.596-6.348zM5.785 5.991c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178A1.17 1.17 0 0 1 4.623 7.17c0-.651.52-1.18 1.162-1.18zm5.813 0c.642 0 1.162.529 1.162 1.18a1.17 1.17 0 0 1-1.162 1.178 1.17 1.17 0 0 1-1.162-1.178c0-.651.52-1.18 1.162-1.18zm5.34 2.867c-1.797-.052-3.746.512-5.28 1.786-1.72 1.428-2.687 3.72-1.78 6.22.942 2.453 3.666 4.229 6.884 4.229.826 0 1.622-.12 2.361-.336a.722.722 0 0 1 .598.082l1.584.926a.272.272 0 0 0 .14.047c.134 0 .24-.111.24-.247 0-.06-.023-.12-.038-.177l-.327-1.233a.582.582 0 0 1-.023-.156.49.49 0 0 1 .201-.398C23.024 18.48 24 16.82 24 14.98c0-3.21-2.931-5.837-6.656-6.088V8.89c-.135-.01-.27-.027-.407-.03zm-2.53 3.274c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.97-.982zm4.844 0c.535 0 .969.44.969.982a.976.976 0 0 1-.969.983.976.976 0 0 1-.969-.983c0-.542.434-.982.969-.982z"/></svg> WeChat: intid85</button>
-                <a href="mailto:duckcheonkorea@gmail.com" class="btn btn-outline">Email Directly</a>
               </div>
             </div>
           </form>
@@ -2204,8 +2033,7 @@
         </div>
       </div>
       <div>
-        <div>WhatsApp: <a href="https://wa.me/821027549616" target="_blank" rel="noopener noreferrer" style="color:#4ADE80; font-weight:600;">+82 10-2754-9616</a> &nbsp;|&nbsp; WeChat ID: <button type="button" onclick="openWechatModal()" style="background:none; border:none; color:#4ADE80; font-weight:700; text-decoration:underline; cursor:pointer; font-family:inherit; font-size:inherit;">intid85</button></div>
-        <div>Email: <a href="mailto:duckcheonkorea@gmail.com" style="color:#fff; text-decoration:underline;">duckcheonkorea@gmail.com</a></div>
+        <div>WhatsApp: <a href="https://wa.me/821027549616" target="_blank" rel="noopener noreferrer" style="color:#4ADE80; font-weight:600;">+82 10-2754-9616</a></div>
         <div style="margin-top:4px;">© 2026 Duckcheon Co., Ltd. Republic of Korea. All rights reserved.</div>
       </div>
     </div>
@@ -2214,60 +2042,13 @@
 
   <!-- Floating Buyer Inquiry Stack (Desktop Corner / Mobile Bottom Dock) -->
   <div class="float-stack" role="navigation" aria-label="Quick Direct Inquiry">
-    <a href="mailto:duckcheonkorea@gmail.com?subject=K-Beauty%20Wholesale%20%26%20Export%20Inquiry" class="float-btn float-email">
-      <span class="desk-label">✉️ Email: duckcheonkorea@gmail.com</span>
-      <span class="mob-label">✉️ Email</span>
-    </a>
-    <button type="button" onclick="openWechatModal()" class="float-btn float-wc">
-      <span class="desk-label">💬 WeChat ID: intid85</span>
-      <span class="mob-label">💬 WeChat</span>
-    </button>
     <a href="https://wa.me/821027549616?text=Hello%20DUCKCHEON%20KOREA%2C%20I%20would%20like%20to%20inquire%20about%20K-Beauty%20wholesale%20%26%20export." target="_blank" rel="noopener noreferrer" class="float-btn float-wa">
       <span class="desk-label">📱 WhatsApp: +82 10-2754-9616</span>
       <span class="mob-label">📱 WhatsApp</span>
     </a>
   </div>
 
-  <!-- WeChat Modal -->
-  <div id="wechatModal" class="wechat-modal-backdrop" onclick="if(event.target===this)closeWechatModal()">
-    <div class="wechat-modal-card">
-      <button type="button" class="wechat-modal-close" onclick="closeWechatModal()" aria-label="Close">&times;</button>
-      <div class="wechat-modal-badge">WeChat Official Trade Desk</div>
-      <h3>Connect on WeChat</h3>
-      <p>Copy our official WeChat ID to chat directly with our Korea export team for catalogs &amp; wholesale pricing.</p>
-      <div class="wechat-id-box">
-        <span class="wechat-id-label">Official WeChat ID (微信号)</span>
-        <div class="wechat-id-value">intid85</div>
-      </div>
-      <button type="button" class="btn btn-wechat" style="width:100%; margin-bottom:14px;" onclick="copyWechatId()">Copy WeChat ID (intid85)</button>
-      <div class="wechat-steps">
-        <div>1. Open WeChat &rarr; Tap <strong>+</strong> &rarr; <strong>Add Contacts</strong></div>
-        <div>2. Paste <strong>intid85</strong> and send a greeting with your company name</div>
-      </div>
-    </div>
-  </div>
-  <div id="wechatToast" class="wechat-toast">WeChat ID "intid85" copied to clipboard!</div>
-
-  <script>
-    function copyWechatId() {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText('intid85');
-      }
-      var toast = document.getElementById('wechatToast');
-      if (toast) {
-        toast.classList.add('show');
-        setTimeout(function() { toast.classList.remove('show'); }, 2600);
-      }
-    }
-    function openWechatModal() {
-      copyWechatId();
-      var modal = document.getElementById('wechatModal');
-      if (modal) modal.classList.add('active');
-    }
-    function closeWechatModal() {
-      var modal = document.getElementById('wechatModal');
-      if (modal) modal.classList.remove('active');
-    }
+<script>
     function handleInquiry(e) {
       e.preventDefault();
       var company = document.getElementById('company').value.trim();
@@ -2277,8 +2058,8 @@
       var type = document.getElementById('type').value;
       var message = document.getElementById('message').value.trim();
 
-      var subject = encodeURIComponent('[K-Beauty Export Inquiry] ' + company + ' (' + country + ')');
-      var body = encodeURIComponent(
+      var text = encodeURIComponent(
+        '[K-Beauty Export Inquiry] ' + company + ' (' + country + ')\n' +
         'Company Name: ' + company + '\n' +
         'Contact Person: ' + name + '\n' +
         'Business Email: ' + email + '\n' +
@@ -2286,7 +2067,7 @@
         'Inquiry Type: ' + type + '\n\n' +
         'Inquiry Details:\n' + message
       );
-      window.location.href = 'mailto:duckcheonkorea@gmail.com?subject=' + subject + '&body=' + body;
+      window.open('https://wa.me/821027549616?text=' + text, '_blank', 'noopener');
     }
   </script>
   <script src="/assets/dctrade-tracker.js?v=20261026c" defer></script>
